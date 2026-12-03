@@ -1,3 +1,6 @@
+# Sentiment Analysis of Women’s Clothing Reviews
+A machine-learning project that analyzes customer reviews from an e-commerce clothing dataset and predicts whether a review has a Good (positive) or Poor (negative) sentiment.
+
 ## Table of Contents
 
 - [Overview](#overview)
